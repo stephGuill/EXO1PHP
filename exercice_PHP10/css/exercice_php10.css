@@ -1,0 +1,82 @@
+
+/* ex10_dashboard.css */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: "Tahoma",sans-serif;
+    padding: 25px;
+}
+.bloc{
+    max-width: 400px;
+    margin: auto;
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 1px 0 7px gray;
+}
+h1{
+    color:white;
+}
+form{
+    margin-top: 20px;
+}
+button{
+    padding: 10px 20px;
+}
+
+/* ex10_failed.css */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{ 
+    font-family: "Tahoma",sans-serif;
+    text-align: center;
+    padding-top: 75px;
+}
+
+.section{
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 1px 0 7px gray;
+}
+button a{
+    padding: 10px 15px;
+    margin-top: 20px;
+}
+   
+/* ex10_login.css */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:"Tahoma",sans-serif;
+    padding: 50px; 
+    margin-top:20px;
+}
+form{
+    max-width: 350px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px white;
+}
+input, button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}

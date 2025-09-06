@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: "Tahoma",sans-serif;
+    padding: 25px;
+}
+.bloc{
+    max-width: 400px;
+    margin: auto;
+    background-color:blue;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 1px 0 7px gray;
+}
+h1{
+    color:white;
+}
+form{
+    margin-top: 20px;
+}
+button{
+    padding: 10px 20px;
+}
+   

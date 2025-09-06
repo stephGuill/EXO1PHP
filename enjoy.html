@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enjoy.html</title>
+</head>
+<body>
+<!-- Créer un formulaire (POST) qui permet de cocher (checkbox)
+ses centres d’intérêt parmi une liste
+(musique, gastronomie, sport, lecture,  manga, litterature, code…). 
+Avec PHP, vérifie qu'au moins deux choix ont été cochés puis affiche
+la liste (<ul>) ou un message d'erreur en fonction.
+Vous devez créer 2 fichiers :
+    • Fichier 1 : enjoy.html 
+    • Fichier 2 : enjoy.php -->
+
+
+     <form action="enjoy.php" method="post">
+            <label>
+                
+                <input type="checkbox" name="loisir[]" value="musique"> Musique
+            </label>
+            
+            <label>
+                <input type="checkbox" name="loisir[]" value="gastronomie"> Gastronomie
+            </label>
+           
+            <label>
+                <input type="checkbox" name="loisir[]" value="sport"> Sport
+            </label>
+            
+            <label>
+                <input type="checkbox" name="loisir[]" value="lecture"> Lecture
+            </label>
+            
+            <label>
+                <input type="checkbox" name="loisir[]" value="manga"> Manga
+            </label>
+            
+            <label>
+                <input type="checkbox" name="loisir[]" value="littérature"> Littérature
+            </label>
+            
+            <label>
+                <input type="checkbox" name="loisir[]" value="code"> Code
+            </label>
+
+            <button type="submit">Envoyer</button>
+        </form>
+</body>
+</html>
